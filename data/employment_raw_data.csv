@@ -1,0 +1,285 @@
+Year,Country,Sector,Employment,Wages,Source
+2010,India,Agriculture,8318,27324.0,World Bank
+2011,India,Agriculture,8322,27915.0,World Bank
+2012,India,Agriculture,7652,27313.0,National Stats
+2013,India,Agriculture,7411,28184.0,National Stats
+2014,India,Agriculture,7058,28906.0,ILO
+2015,India,Agriculture,6917,29360.0,National Stats
+2016,India,Agriculture,6862,28841.0,ILO
+2017,India,Agriculture,6514,29958.0,World Bank
+2018,India,Agriculture,6361,29841.0,National Stats
+2019,India,Agriculture,6454,30212.0,World Bank
+2020,India,Agriculture,6164,30484.0,World Bank
+2021,India,Agriculture,6140,31206.0,World Bank
+2022,India,Agriculture,6084,32394.0,World Bank
+2023,India,Agriculture,5856,31375.0,National Stats
+2010,India,Manufacturing,5129,45214.0,National Stats
+2011,India,Manufacturing,5137,45032.0,ILO
+2012,India,Manufacturing,5102,46880.0,National Stats
+2013,India,Manufacturing,5151,46791.0,World Bank
+2014,India,Manufacturing,5180,48198.0,National Stats
+2015,India,Manufacturing,5250,49144.0,ILO
+2016,India,Manufacturing,5309,49912.0,National Stats
+2017,India,Manufacturing,5365,49649.0,National Stats
+2018,India,Manufacturing,5360,51308.0,World Bank
+2019,India,Manufacturing,5359,53782.0,World Bank
+2020,India,Manufacturing,5051,54327.0,National Stats
+2021,India,Manufacturing,5223,54647.0,World Bank
+2022,India,Manufacturing,5275,56087.0,National Stats
+2023,India,Manufacturing,5269,56102.0,ILO
+2010,India,Services,8127,49428.0,ILO
+2011,India,Services,8173,49026.0,World Bank
+2012,India,Services,8255,51351.0,National Stats
+2013,India,Services,8496,51758.0,ILO
+2014,India,Services,8691,53738.0,World Bank
+2015,India,Services,8921,53869.0,World Bank
+2016,India,Services,9070,55288.0,National Stats
+2017,India,Services,9313,56430.0,National Stats
+2018,India,Services,9510,58499.0,World Bank
+2019,India,Services,9786,59270.0,National Stats
+2020,India,Services,9257,60591.0,World Bank
+2021,India,Services,9744,60768.0,World Bank
+2022,India,Services,9832,63742.0,World Bank
+2023,India,Services,9994,66018.0,National Stats
+2010,India,IT,1456,57292.0,ILO
+2011,India,IT,1507,59375.0,National Stats
+2012,India,IT,1560,61270.0,ILO
+2013,India,IT,1572,64092.0,World Bank
+2014,India,IT,1692,65255.0,World Bank
+2015,India,IT,1811,67540.0,National Stats
+2016,India,IT,1949,70419.0,ILO
+2017,India,IT,2065,71672.0,World Bank
+2018,India,IT,2218,75512.0,ILO
+2019,India,IT,2434,78239.0,World Bank
+2020,India,IT,2748,79034.0,National Stats
+2021,India,IT,2827,82718.0,ILO
+2022,India,IT,2883,86853.0,ILO
+2023,India,IT,2931,87604.0,ILO
+2010,USA,Agriculture,1823,38259.0,BLS
+2011,USA,Agriculture,1892,40221.0,BLS
+2012,USA,Agriculture,1874,38421.0,OECD
+2013,USA,Agriculture,1848,38986.0,OECD
+2014,USA,Agriculture,1784,39574.0,BLS
+2015,USA,Agriculture,1802,40516.0,BLS
+2016,USA,Agriculture,1754,40270.0,BLS
+2017,USA,Agriculture,1690,41363.0,BLS
+2018,USA,Agriculture,1742,41975.0,BLS
+2019,USA,Agriculture,1678,41642.0,BLS
+2020,USA,Agriculture,1575,42438.0,OECD
+2021,USA,Agriculture,1513,43965.0,OECD
+2022,USA,Agriculture,1439,44554.0,OECD
+2023,USA,Agriculture,1400,44440.0,BLS
+2010,USA,Manufacturing,3010,62104.0,BLS
+2011,USA,Manufacturing,3003,62675.0,BLS
+2012,USA,Manufacturing,2966,65167.0,BLS
+2013,USA,Manufacturing,2980,66050.0,ILO
+2014,USA,Manufacturing,2999,68679.0,BLS
+2015,USA,Manufacturing,2994,69710.0,ILO
+2016,USA,Manufacturing,3018,71414.0,OECD
+2017,USA,Manufacturing,2983,69604.0,BLS
+2018,USA,Manufacturing,3051,74212.0,ILO
+2019,USA,Manufacturing,3046,75258.0,BLS
+2020,USA,Manufacturing,2862,73963.0,ILO
+2021,USA,Manufacturing,2957,76313.0,ILO
+2022,USA,Manufacturing,2960,78086.0,BLS
+2023,USA,Manufacturing,2973,79855.0,BLS
+2010,USA,Services,13400,66219.0,BLS
+2011,USA,Services,13546,68547.0,OECD
+2012,USA,Services,13688,71002.0,BLS
+2013,USA,Services,13757,72963.0,ILO
+2014,USA,Services,13966,74167.0,BLS
+2015,USA,Services,14350,77701.0,OECD
+2016,USA,Services,14624,77036.0,OECD
+2017,USA,Services,14974,79772.0,BLS
+2018,USA,Services,15094,81422.0,ILO
+2019,USA,Services,15866,85440.0,OECD
+2020,USA,Services,14927,84563.0,OECD
+2021,USA,Services,15866,87209.0,OECD
+2022,USA,Services,16428,87737.0,BLS
+2023,USA,Services,16350,90437.0,ILO
+2010,USA,IT,2390,79355.0,ILO
+2011,USA,IT,2737,82720.0,ILO
+2012,USA,IT,2840,86095.0,ILO
+2013,USA,IT,2887,91995.0,ILO
+2014,USA,IT,2953,90663.0,ILO
+2015,USA,IT,3454,93638.0,ILO
+2016,USA,IT,3645,99059.0,BLS
+2017,USA,IT,3767,101530.0,ILO
+2018,USA,IT,4125,106057.0,BLS
+2019,USA,IT,4386,106705.0,BLS
+2020,USA,IT,4692,112206.0,BLS
+2021,USA,IT,4887,,BLS
+2022,USA,IT,5392,120728.0,ILO
+2023,USA,IT,5769,124543.0,BLS
+2010,Germany,Agriculture,1180,35650.0,OECD
+2011,Germany,Agriculture,1151,37618.0,Eurostat
+2012,Germany,Agriculture,1180,37124.0,Eurostat
+2013,Germany,Agriculture,1114,38020.0,Eurostat
+2014,Germany,Agriculture,1099,38074.0,ILO
+2015,Germany,Agriculture,1105,38516.0,Eurostat
+2016,Germany,Agriculture,1044,38440.0,OECD
+2017,Germany,Agriculture,1023,39007.0,ILO
+2018,Germany,Agriculture,997,39499.0,Eurostat
+2019,Germany,Agriculture,1019,38580.0,OECD
+2020,Germany,Agriculture,979,40713.0,Eurostat
+2021,Germany,Agriculture,953,40010.0,Eurostat
+2022,Germany,Agriculture,942,42664.0,OECD
+2023,Germany,Agriculture,946,41878.0,OECD
+2010,Germany,Manufacturing,2930,59305.0,Eurostat
+2011,Germany,Manufacturing,2927,61607.0,ILO
+2012,Germany,Manufacturing,2956,63115.0,ILO
+2013,Germany,Manufacturing,2981,64262.0,Eurostat
+2014,Germany,Manufacturing,3005,64542.0,OECD
+2015,Germany,Manufacturing,3017,64219.0,OECD
+2016,Germany,Manufacturing,3062,64899.0,OECD
+2017,Germany,Manufacturing,3064,68437.0,ILO
+2018,Germany,Manufacturing,3101,70336.0,OECD
+2019,Germany,Manufacturing,3051,69629.0,Eurostat
+2020,Germany,Manufacturing,2865,70402.0,OECD
+2021,Germany,Manufacturing,2996,71473.0,OECD
+2022,Germany,Manufacturing,2968,73567.0,ILO
+2023,Germany,Manufacturing,2953,75204.0,OECD
+2010,Germany,Services,10200,65781.0,Eurostat
+2011,Germany,Services,10134,66384.0,OECD
+2012,Germany,Services,10355,67956.0,OECD
+2013,Germany,Services,10316,68410.0,OECD
+2014,Germany,Services,10606,68867.0,ILO
+2015,Germany,Services,10876,73008.0,Eurostat
+2016,Germany,Services,11030,74578.0,ILO
+2017,Germany,Services,11292,75564.0,OECD
+2018,Germany,Services,11566,75959.0,OECD
+2019,Germany,Services,11788,79101.0,Eurostat
+2020,Germany,Services,11351,79103.0,ILO
+2021,Germany,Services,12348,81231.0,OECD
+2022,Germany,Services,12485,84210.0,OECD
+2023,Germany,Services,12749,87512.0,OECD
+2010,Germany,IT,980,77301.0,ILO
+2011,Germany,IT,1066,81670.0,ILO
+2012,Germany,IT,1130,79146.0,OECD
+2013,Germany,IT,1189,84509.0,OECD
+2014,Germany,IT,1325,85144.0,OECD
+2015,Germany,IT,1340,89133.0,Eurostat
+2016,Germany,IT,1452,94008.0,ILO
+2017,Germany,IT,1479,93104.0,ILO
+2018,Germany,IT,1583,99019.0,ILO
+2019,Germany,IT,1729,103329.0,ILO
+2020,Germany,IT,1910,106988.0,ILO
+2021,Germany,IT,1979,109949.0,Eurostat
+2022,Germany,IT,2128,115398.0,Eurostat
+2023,Germany,IT,2311,117401.0,ILO
+2010,Japan,Agriculture,2010,33940.0,National Stats
+2011,Japan,Agriculture,1846,33739.0,National Stats
+2012,Japan,Agriculture,1723,33602.0,National Stats
+2013,Japan,Agriculture,1724,35088.0,National Stats
+2014,Japan,Agriculture,1696,36244.0,ILO
+2015,Japan,Agriculture,1655,36822.0,ILO
+2016,Japan,Agriculture,1623,36064.0,OECD
+2017,Japan,Agriculture,1516,36469.0,National Stats
+2018,Japan,Agriculture,1466,37855.0,OECD
+2019,Japan,Agriculture,1373,38076.0,ILO
+2020,Japan,Agriculture,1286,38580.0,National Stats
+2021,Japan,Agriculture,1196,39307.0,ILO
+2022,Japan,Agriculture,1148,38918.0,OECD
+2023,Japan,Agriculture,1100,39958.0,ILO
+2010,Japan,Manufacturing,3150,55841.0,ILO
+2011,Japan,Manufacturing,3173,58137.0,OECD
+2012,Japan,Manufacturing,3170,56749.0,OECD
+2013,Japan,Manufacturing,3166,60066.0,ILO
+2014,Japan,Manufacturing,3191,60024.0,ILO
+2015,Japan,Manufacturing,3275,63132.0,OECD
+2016,Japan,Manufacturing,3287,62477.0,National Stats
+2017,Japan,Manufacturing,3264,63766.0,National Stats
+2018,Japan,Manufacturing,3273,64895.0,National Stats
+2019,Japan,Manufacturing,3220,63709.0,OECD
+2020,Japan,Manufacturing,3026,66476.0,National Stats
+2021,Japan,Manufacturing,3211,69272.0,OECD
+2022,Japan,Manufacturing,3183,69730.0,OECD
+2023,Japan,Manufacturing,3182,70813.0,ILO
+2010,Japan,Services,11000,61567.0,National Stats
+2011,Japan,Services,11371,61274.0,ILO
+2012,Japan,Services,11611,66196.0,ILO
+2013,Japan,Services,12055,65205.0,OECD
+2014,Japan,Services,12392,66491.0,ILO
+2015,Japan,Services,12536,68451.0,OECD
+2016,Japan,Services,12671,70202.0,ILO
+2017,Japan,Services,12993,70732.0,ILO
+2018,Japan,Services,13337,72264.0,ILO
+2019,Japan,Services,13324,73824.0,National Stats
+2020,Japan,Services,12353,74129.0,OECD
+2021,Japan,Services,13350,76661.0,OECD
+2022,Japan,Services,13390,75681.0,OECD
+2023,Japan,Services,14060,81473.0,ILO
+2010,Japan,IT,1240,71396.0,ILO
+2011,Japan,IT,1257,74116.0,ILO
+2012,Japan,IT,1346,76880.0,ILO
+2013,Japan,IT,1454,80394.0,National Stats
+2014,Japan,IT,1518,83411.0,ILO
+2015,Japan,IT,1570,83968.0,ILO
+2016,Japan,IT,1750,87742.0,OECD
+2017,Japan,IT,1842,92972.0,OECD
+2018,Japan,IT,1975,94444.0,OECD
+2019,Japan,IT,2085,95905.0,OECD
+2020,Japan,IT,2215,101269.0,OECD
+2021,Japan,IT,2399,103165.0,National Stats
+2022,Japan,IT,2659,103680.0,National Stats
+2023,Japan,IT,2683,109821.0,National Stats
+2010,Brazil,Agriculture,2960,29007.0,World Bank
+2011,Brazil,Agriculture,2872,29177.0,World Bank
+2012,Brazil,Agriculture,2827,29150.0,National Stats
+2013,Brazil,Agriculture,2821,30126.0,World Bank
+2014,Brazil,Agriculture,2806,30447.0,National Stats
+2015,Brazil,Agriculture,2737,30535.0,National Stats
+2016,Brazil,Agriculture,2615,30564.0,World Bank
+2017,Brazil,Agriculture,2487,31383.0,World Bank
+2018,Brazil,Agriculture,2458,31818.0,World Bank
+2019,Brazil,Agriculture,2470,32532.0,ILO
+2020,Brazil,Agriculture,2379,32242.0,National Stats
+2021,Brazil,Agriculture,2357,32236.0,World Bank
+2022,Brazil,Agriculture,2300,33479.0,ILO
+2023,Brazil,Agriculture,2263,33011.0,National Stats
+2010,Brazil,Manufacturing,2480,48554.0,National Stats
+2011,Brazil,Manufacturing,2480,48721.0,World Bank
+2012,Brazil,Manufacturing,2416,48473.0,World Bank
+2013,Brazil,Manufacturing,2392,50755.0,National Stats
+2014,Brazil,Manufacturing,2456,50219.0,World Bank
+2015,Brazil,Manufacturing,2471,53299.0,World Bank
+2016,Brazil,Manufacturing,2442,53176.0,National Stats
+2017,Brazil,Manufacturing,2401,52895.0,National Stats
+2018,Brazil,Manufacturing,2396,54473.0,National Stats
+2019,Brazil,Manufacturing,2410,54402.0,National Stats
+2020,Brazil,Manufacturing,2311,56403.0,World Bank
+2021,Brazil,Manufacturing,2382,57367.0,ILO
+2022,Brazil,Manufacturing,2405,59638.0,ILO
+2023,Brazil,Manufacturing,2363,60509.0,ILO
+2010,Brazil,Services,9100,51046.0,National Stats
+2011,Brazil,Services,9136,53345.0,National Stats
+2012,Brazil,Services,9239,53115.0,World Bank
+2013,Brazil,Services,9460,54838.0,National Stats
+2014,Brazil,Services,9823,56192.0,World Bank
+2015,Brazil,Services,10061,57273.0,ILO
+2016,Brazil,Services,10329,58609.0,National Stats
+2017,Brazil,Services,10715,59439.0,National Stats
+2018,Brazil,Services,10630,63201.0,National Stats
+2019,Brazil,Services,10802,61235.0,National Stats
+2020,Brazil,Services,10232,64178.0,World Bank
+2021,Brazil,Services,10812,66446.0,National Stats
+2022,Brazil,Services,11107,65813.0,World Bank
+2023,Brazil,Services,11613,68981.0,National Stats
+2010,Brazil,IT,840,60890.0,World Bank
+2011,Brazil,IT,915,61638.0,ILO
+2012,Brazil,IT,983,65049.0,ILO
+2013,Brazil,IT,1044,69350.0,World Bank
+2014,Brazil,IT,1074,70574.0,World Bank
+2015,Brazil,IT,1115,72528.0,ILO
+2016,Brazil,IT,1238,74432.0,National Stats
+2017,Brazil,IT,1321,76292.0,National Stats
+2018,Brazil,IT,1395,79870.0,World Bank
+2019,Brazil,IT,1411,83285.0,ILO
+2020,Brazil,IT,1495,82209.0,ILO
+2021,Brazil,IT,1601,87458.0,World Bank
+2022,Brazil,IT,1636,92557.0,ILO
+2023,Brazil,IT,1883,95115.0,ILO
+2020,Brazil,Manufacturing,2311,56403.0,ILO
+2017,Brazil,Manufacturing,2401,52895.0,ILO
+2021,Japan,Manufacturing,3211,69272.0,ILO
+2015,Germany,Services,10876,73008.0,ILO
